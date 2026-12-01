@@ -377,3 +377,12 @@ Snippet-based (official ticketing domains blocked by the network proxy); seat ma
 | Estadio San Mames (Bilbao) | Athletic Club vs Real Betis — LaLiga MD17 [status update] | 2026-12-20 | Announced — general public sale opens 2026-11-30 (member presale until 11-30 10:30); VIP already on sale. Medium-high confidence (official club news 11-26) |
 
 (Status notes, not alerts: a second Estopa date at Metropolitano, 2027-07-08, appears on one non-official listing only — unconfirmed, not reported. Benfica vs Braga may be 2026-12-13, not 12-14. Porto vs Slavia Praha 2027-01-19 is reportedly Champions League. Uruguayan final 1st leg 12-03 venue still conditional; no sale yet.)
+
+## 2026-12-01
+
+Snippet-based (athletic-club.eus and Portuguese news/ticketing sites blocked by the network proxy); seat maps not verified first-hand. Read from origin/main before comparing.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Jose Alvalade (Lisbon) | Plutonio concert — second date (5 June show sold out) | 2027-06-06 | On sale now — announced 2026-11-28; ~EUR43–62 incl. fees via Everything Is New / Ticketline. Medium-high confidence |
+| Estadio San Mames (Bilbao) | Athletic Club vs Real Betis — LaLiga MD17 [status update] | 2026-12-20 | On sale now — general public sale scheduled to open 2026-11-30 (official club news 11-26); previously logged as announced. Medium confidence (opening not confirmed first-hand) |
