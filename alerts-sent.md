@@ -386,3 +386,14 @@ Snippet-based (athletic-club.eus and Portuguese news/ticketing sites blocked by 
 |---|---|---|---|
 | Estadio Jose Alvalade (Lisbon) | Plutonio concert — second date (5 June show sold out) | 2027-06-06 | On sale now — announced 2026-11-28; ~EUR43–62 incl. fees via Everything Is New / Ticketline. Medium-high confidence |
 | Estadio San Mames (Bilbao) | Athletic Club vs Real Betis — LaLiga MD17 [status update] | 2026-12-20 | On sale now — general public sale scheduled to open 2026-11-30 (official club news 11-26); previously logged as announced. Medium confidence (opening not confirmed first-hand) |
+
+## 2026-12-03
+
+Snippet-based (realmadrid.com blocked by the network proxy); seat maps not verified first-hand. Read from origin/main before comparing.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs Levante UD — LaLiga MD19 | 2027-01-10 | VIP on sale now (from EUR275); general public "coming soon", no date announced. Online only |
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs Real Betis — LaLiga MD21 | 2027-01-24 | VIP on sale now (from EUR325); general public "coming soon", no date announced |
+
+(Not logged — no on-sale date: El Mago Pop stadium tour opening at the Bernabeu in 2027.)
