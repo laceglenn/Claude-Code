@@ -397,3 +397,13 @@ Snippet-based (realmadrid.com blocked by the network proxy); seat maps not verif
 | Estadio Santiago Bernabeu (Madrid) | Real Madrid vs Real Betis — LaLiga MD21 | 2027-01-24 | VIP on sale now (from EUR325); general public "coming soon", no date announced |
 
 (Not logged — no on-sale date: El Mago Pop stadium tour opening at the Bernabeu in 2027.)
+
+## 2026-12-04
+
+Snippet-based (udlaspalmas.es, rtvc.es, diariodeavisos.elespanol.com not loadable from this session); seat map not verified first-hand. Read from origin/main before comparing.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio de Gran Canaria (Las Palmas) | UD Las Palmas vs CD Tenerife — Canary derby, LaLiga Hypermotion MD20 ("Dia del Club") | 2027-01-02/03 (TBC) | Announced — season-ticket holders' activation from 2026-12-02 12:00 to 12-16; general sale of released seats on 2026-12-17 (box offices reportedly open from 12-04). Medium confidence |
+
+(Status notes, not alerts: Real Madrid vs Getafe / vs LASK general sale still "coming soon". Benfica vs Sporting at Estadio da Luz reported for 2026-12-29, no official sale info found. Celta vs Deportivo ~2027-01-03 and Porto vs Slavia Praha ~2027-01-19 are only on resale listings so far.)
