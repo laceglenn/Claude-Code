@@ -407,3 +407,17 @@ Snippet-based (udlaspalmas.es, rtvc.es, diariodeavisos.elespanol.com not loadabl
 | Estadio de Gran Canaria (Las Palmas) | UD Las Palmas vs CD Tenerife — Canary derby, LaLiga Hypermotion MD20 ("Dia del Club") | 2027-01-02/03 (TBC) | Announced — season-ticket holders' activation from 2026-12-02 12:00 to 12-16; general sale of released seats on 2026-12-17 (box offices reportedly open from 12-04). Medium confidence |
 
 (Status notes, not alerts: Real Madrid vs Getafe / vs LASK general sale still "coming soon". Benfica vs Sporting at Estadio da Luz reported for 2026-12-29, no official sale info found. Celta vs Deportivo ~2027-01-03 and Porto vs Slavia Praha ~2027-01-19 are only on resale listings so far.)
+
+## 2026-12-07
+
+Snippet-based (slbenfica.pt, sporting.pt, fcbarcelona.com, athletic-club.eus, realmadrid.com, cariverplate.com.ar not loadable from this session); seat maps not verified first-hand. Read from origin/main before comparing.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs SC Braga — Liga Betclic MD14 | 2026-12-14 20:15 (some sources 12-13) | On sale now — members from 12-03 15:00, registered fans from 12-04 15:00; max 5/purchase, up to ~EUR95 (official slbenfica.pt news 12-02). High confidence |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs Atletico CP — Taca de Portugal round of 16 | 2026-12-16 20:45 | On sale now — members from 12-02, general public from 12-03 11:00. Medium-high confidence |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs CD Tondela — Taca de Portugal round of 16 | 2026-12-17 20:45 (some sources 12-16) | On sale now — "ticket sales" item on slbenfica.pt; details not visible. Medium confidence |
+| Camp Nou (Barcelona) | FC Barcelona vs Atletico de Madrid — LaLiga MD23 | 2027-02-07 | VIP on sale now; Basic tickets not yet on sale ("notify me"). Medium confidence |
+| Estadio San Mames (Bilbao) | Athletic Club vs Levante UD — LaLiga MD21 | 2027-01-24 | Announced — VIP match-day sale opens 2027-01-11 10:30; member/general dates not announced. Medium confidence |
+
+(Not logged — no on-sale date: River Plate vs Inter Miami friendly at Monumental 2027-01-19; Benfica vs Sporting at Luz confirmed 2026-12-29 20:45; Athletic vs Osasuna 02-07, Espanyol vs Rayo 02-07. Benfica vs OFI Crete 12-10 previously reported sold out. Liga AUF finals were not at Centenario. Grand Stade de Marrakech still closed; Nueva Romareda still under construction.)
