@@ -158,3 +158,41 @@ Log of events already emailed to the user, so future checks don't repeat them.
 |---|---|---|---|
 | Estadio Santiago Bernabeu (Madrid) | Real Madrid vs RB Leipzig — UEFA Champions League (league phase) | 2026-10-21 | On sale now — official realmadrid.com ticket page exists; official channels realmadrid.com and entradas.com only |
 | Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs Vitoria SC — Liga Betclic | 2026-10-11 | On sale now (low-medium confidence) — availability seen only via third-party listings; official Benfica channels per club notice, event-specific official page not confirmed |
+
+## 2026-12-08
+
+**Note:** Every official ticketing domain was blocked by this session's network egress proxy. Findings rely on search-engine results that cite official pages. Confidence is noted per row. No seat map was confirmed first-hand.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Metropolitano (Madrid) | Atletico Madrid vs Fenerbahce SK — UEFA Champions League MD8 [status update] | 2027-01-27 | On sale now — general sale opened 2026-11-25, from EUR40 (previously logged as premium only; medium confidence) |
+| Camp Nou (Barcelona) | FC Barcelona vs Como 1907 — UEFA Champions League MD8 | 2027-01-27 | On sale now |
+| Camp Nou (Barcelona) | FC Barcelona vs Valencia CF — LaLiga MD22 | 2027-01-31 | VIP on sale; general sale likely but unconfirmed (medium confidence) |
+| RCDE Stadium (Barcelona) | RCD Espanyol vs RC Celta — LaLiga MD16 | 2026-12-14 | On sale now |
+| RCDE Stadium (Barcelona) | RCD Espanyol vs FC Barcelona — LaLiga MD18 (derby) | 2027-01-02 | On sale now |
+| RCDE Stadium (Barcelona) | RCD Espanyol vs Real Betis — LaLiga MD19 | 2027-01-10 | On sale now |
+| RCDE Stadium (Barcelona) | RCD Espanyol vs Villarreal CF — LaLiga MD21 | 2027-01-24 | On sale now |
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs LASK — UEFA Champions League MD7 | 2027-01-19 | VIP on sale; general sale "coming soon", no date announced |
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs Real Betis — LaLiga MD21 | 2027-01-24 | VIP on sale; general sale status unclear |
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs FC Barcelona — LaLiga MD35 (El Clasico) | 2027-05-09 | VIP/premium on sale; general sale "coming soon", no date announced |
+| Estadio Metropolitano (Madrid) | Atletico Madrid vs Valencia CF — LaLiga MD16 | 2026-12-13 | On sale now |
+| Estadio San Mames (Bilbao) | Athletic Club vs Real Betis — LaLiga MD17 | 2026-12-20 | On sale now |
+| Estadio San Mames (Bilbao) | Arde Bogota — "Como construir un recuerdo" tour | 2027-06-12 | On sale now |
+| Estadio de Gran Canaria (Las Palmas) | UD Las Palmas vs CD Tenerife — LaLiga Hypermotion MD20 (derby) | 2027-01-02/03 (TBC) | Partly on sale (available seats); general sale of released season-ticket seats opens 2026-12-17 |
+| Estadio de Balaidos (Vigo) | Alejandro Sanz — "Y Ahora Que+?" tour 2027 | 2027-07-03 | On sale now |
+| Estadio Anoeta (San Sebastian) | Real Sociedad vs Getafe CF — LaLiga | 2026-12-13 | Likely on sale (low confidence) |
+| Estadio do Dragao (Porto) | FC Porto vs Estrela da Amadora — Liga Portugal Betclic | 2026-12-13 | On sale now |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs SC Braga — Liga Betclic MD14 | ~2026-12-13/14 | On sale now (members/registered fans) |
+| Estadio Monumental (Buenos Aires) | Mana — "Vivir Sin Aire Tour" | 2026-12-10 | On sale now |
+| Estadio Monumental (Buenos Aires) | Karol G — "Viajando Por El Mundo Tropitour" | 2027-02-05 | On sale now |
+| Estadio Monumental (Buenos Aires) | Foo Fighters — "Take Cover Tour" | 2027-02-25 | On sale now |
+| Estadio Monumental (Buenos Aires) | U2 — "The Greatest Show on Earth" (4 dates) | 2027-03-23, 03-25, 03-27, 03-29 | First three sold out; 03-29 on sale now (since 2026-11-18) |
+| Estadio Monumental (Buenos Aires) | Milo J — "La vida era mas corta – Vuelta Final" | 2027-06-05 | Announced — presale 2026-12-14 16:00, general sale 2026-12-15 16:00 (single source) |
+
+**No change:**
+- Mestalla: nothing new.
+- Nueva Romareda: still inactive.
+- Jose Alvalade: nothing new confirmed.
+- Centenario: nothing new confirmed.
+- Agadir, Fes and Tanger: no official sales found. Fes is under renovation.
+- Grand Stade de Marrakech: still closed.
