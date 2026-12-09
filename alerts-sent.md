@@ -196,3 +196,12 @@ Log of events already emailed to the user, so future checks don't repeat them.
 - Centenario: nothing new confirmed.
 - Agadir, Fes and Tanger: no official sales found. Fes is under renovation.
 - Grand Stade de Marrakech: still closed.
+
+## 2026-12-09
+
+**Note:** Official ticketing domains were blocked by this session's network egress proxy again. Findings rely on search-engine results that cite official pages. Confidence is noted per row. No seat map was confirmed first-hand.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Metropolitano (Madrid) | Estopa — "La Maketa" tour | 2027-07-09 (unconfirmed 2nd date 2027-07-08) | On sale now — general sale opened 2026-11-17 via estopa.com, per an official Atletico news page (medium confidence) |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | U2 — "The Greatest Show on Earth" (2 dates) | 2027-05-27, 2027-05-28 | On sale now — general sale opened 2026-11-06 via Live Nation Portugal; current availability unconfirmed |
