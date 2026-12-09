@@ -9,6 +9,7 @@ weekends and Swiss federal / Zurich cantonal public holidays.
 | October | 2026 | 2026-10-14 (Wednesday) |
 | October | 2026 | 2026-10-14 (Wednesday) |
 | November | 2026 | 2026-11-13 (Friday) |
+| December | 2026 | 2026-12-14 (Monday) |
 
 ## Notes
 
@@ -27,3 +28,8 @@ weekends and Swiss federal / Zurich cantonal public holidays.
   November (Allerheiligen, Nov 1, is a Sunday and not a Zurich holiday);
   Sechseläuten (April) and Knabenschiessen (Sept 14) are not in this month.
   Business days counted: Nov 2, 3, 4, 5, 6, 9, 10, 11, 12, 13.
+- **December 2026**: Zurich/Swiss public holidays this month are Christmas Day
+  (Fri, Dec 25) and St. Stephen's Day (Sat, Dec 26), both after the counting
+  window; Sechseläuten (Apr 20) and Knabenschiessen (Sep 14) are in other
+  months. Dec 1 is a Tuesday. Business days counted: Dec 1, 2, 3, 4, 7, 8, 9,
+  10, 11, 14.
