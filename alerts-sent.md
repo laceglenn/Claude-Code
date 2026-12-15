@@ -484,3 +484,16 @@ Snippet-based. The official club sites (fcbarcelona.com, rcdespanyol.com, athlet
 | Estadio Anoeta (San Sebastian) | Real Sociedad vs CA Osasuna — LaLiga | 2027-01-03 (TBC) | On sale now (probably) — official portal shows Zona S from EUR45, other zones sold out; club fixtures page says "Venta no disponible". Low-medium confidence |
 
 (Not logged: Athletic vs Celta 2027-02-21, official page describes the presale but the status is unclear. IR Tanger vs RS Berkane at Grand Stade de Tanger 12-13, no confirmed sale. Celta vs Lillestrom 01-28, resale listings only. Milo J at Monumental still announced: presale 12-14, general 12-15.)
+
+## 2026-12-15
+
+Snippet-based. Official club and ticketing domains could not be loaded from this session. Seat maps were not checked first-hand.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Jose Alvalade (Lisbon) | Jennifer Lopez — "Space Angel Summer Tour" | 2027-06-30 20:00 | On sale now — general sale opened 2026-12-13 10:00 via Ticketline / Everything Is New, EUR102–150 incl. fees. High confidence |
+| Estadio Metropolitano (Madrid) | Atletico Madrid vs RC Celta — LaLiga | 2027-03-07 (TBC) | On sale now — members from 2026-12-10, general public from 12-12 10:00; VIP via Neptuno Premium. Medium confidence (date low) |
+| Estadio Metropolitano (Madrid) | Hombres G — "Acojonante" [status update] | 2027-07-03 20:30 | On sale now — general sale opened 2026-12-14 12:00 as scheduled (previously logged as announced). Medium-high confidence |
+| Estadio Monumental (Buenos Aires) | Milo J — "La vida era mas corta – Vuelta Final" [status update] | 2027-06-05 | On sale now — Banco Macro presale from 2026-12-14 16:00; general sale 2026-12-15 16:00 ART via All Access (previously logged as announced). Medium confidence |
+
+(Not logged, no change: UD Las Palmas vs CD Tenerife now fixed for 2027-01-03 17:30, general sale still 12-17. Barcelona vs Atletico 02-07 and vs Valencia 01-31, and Real Madrid vs LASK 01-19 and vs Betis 01-24: general sale still not open. River Plate vs Inter Miami 01-19: no sale date. Benfica vs Sporting 12-29: no official sale date found. Coldplay at Centenario Oct 2027 is a rumour only. Marrakech and Fes are under renovation; Nueva Romareda is under construction.)
