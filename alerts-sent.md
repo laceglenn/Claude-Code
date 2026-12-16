@@ -205,3 +205,31 @@ Log of events already emailed to the user, so future checks don't repeat them.
 |---|---|---|---|
 | Estadio Metropolitano (Madrid) | Estopa — "La Maketa" tour | 2027-07-09 (unconfirmed 2nd date 2027-07-08) | On sale now — general sale opened 2026-11-17 via estopa.com, per an official Atletico news page (medium confidence) |
 | Estadio do Sport Lisboa e Benfica (Lisbon) | U2 — "The Greatest Show on Earth" (2 dates) | 2027-05-27, 2027-05-28 | On sale now — general sale opened 2026-11-06 via Live Nation Portugal; current availability unconfirmed |
+
+## 2026-12-16
+
+**Note:** WebFetch could not reach any official ticketing domain this round because the session's network egress proxy blocked them. Findings rely on search results that cite official pages. Confidence is noted per row. No seat map was confirmed first-hand.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Monumental (Buenos Aires) | Milo J — "La vida era mas corta – Vuelta Final" [status update] | 2027-06-05 | On sale now. Presale opened 2026-12-14 and general sale 2026-12-15 via All Access. No sellout or extra date reported (medium-high confidence) |
+| Estadio Metropolitano (Madrid) | Hombres G — "Acojonante" (only Spain show of 2027) | 2027-07-03 | On sale now. Sale began 2026-12-14 per official Atletico/Metropolitano news (medium-high confidence) |
+| Estadio Metropolitano (Madrid) | Don Omar — "The Last King Tour" | 2027-07-15 | On sale now via Fever presale. Seen only on aggregators, not on an official page (low confidence) |
+| Estadio San Mames (Bilbao) | Athletic Club vs Levante UD — LaLiga MD21 | ~2027-01-24 | Announced. Member (Socio) sale starts 2027-01-11 10:30; general sale date not yet published (medium confidence) |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs CD Tondela — Taca de Portugal round of 16 | 2026-12-17 | On sale now (members since 12-07, public since 12-08) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs Atletico CP — Taca de Portugal round of 16 | 2026-12-16 | On sale now (match is tonight) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs FC Barcelona — UEFA Champions League league phase | 2027-01-20 | On sale now, members only so far (since 2026-11-11) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs CD Santa Clara — Liga Betclic MD18 | 2027-01-10 | Listed with buy links on sporting.pt/bilhetes, but club pages give conflicting dates (low-medium confidence) |
+| Estadio Jose Alvalade (Lisbon) | Jennifer Lopez — "Space Angel Summer Tour" | 2027-06-30 | On sale now via Ticketline since 2026-12-13 (many sections showing unavailable) |
+| Estadio do Dragao (Porto) | FC Porto vs SK Slavia Praha — UEFA Champions League | 2027-01-19 | On sale now (since 2026-11-25, members with dues paid) |
+
+**No change:**
+- Real Madrid vs LASK, Real Madrid vs Betis and Real Madrid vs Barcelona: still VIP only; general sale "coming soon".
+- Barca vs Valencia and Barca vs Elche: general sale still unconfirmed.
+- Las Palmas vs Tenerife: general sale of seats left unclaimed by season-ticket holders opens 2026-12-17, as logged.
+- UCL Final 2027: no UEFA ballot details yet.
+- Mestalla: second-half 2026-27 sale not announced.
+- Nueva Romareda: no events yet; the 2027 Zaragoza concerts are at the temporary Ibercaja Estadio.
+- Agadir, Fes, Marrakech and Tanger: nothing on sale or announced.
+- Centenario: Luis Miguel announced for 2027-12-01, but no on-sale date yet, so not logged.
+- Gran Canaria: Don Omar announced for 2027-07-24 at the stadium annex, but no on-sale date yet, so not logged.
