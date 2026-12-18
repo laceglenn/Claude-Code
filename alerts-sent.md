@@ -497,3 +497,13 @@ Snippet-based. Official club and ticketing domains could not be loaded from this
 | Estadio Monumental (Buenos Aires) | Milo J — "La vida era mas corta – Vuelta Final" [status update] | 2027-06-05 | On sale now — Banco Macro presale from 2026-12-14 16:00; general sale 2026-12-15 16:00 ART via All Access (previously logged as announced). Medium confidence |
 
 (Not logged, no change: UD Las Palmas vs CD Tenerife now fixed for 2027-01-03 17:30, general sale still 12-17. Barcelona vs Atletico 02-07 and vs Valencia 01-31, and Real Madrid vs LASK 01-19 and vs Betis 01-24: general sale still not open. River Plate vs Inter Miami 01-19: no sale date. Benfica vs Sporting 12-29: no official sale date found. Coldplay at Centenario Oct 2027 is a rumour only. Marrakech and Fes are under renovation; Nueva Romareda is under construction.)
+
+## 2026-12-18
+
+Snippet-based. Official club and ticketing domains could not be loaded from this session (atleticodemadrid.com failed to resolve).
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Metropolitano (Madrid) | Atletico Madrid vs Real Racing Club — LaLiga MD19 [status update] | 2027-01-09/10 (official calendar: Sat 01-09 14:00, TBC) | On sale now. The official ticket page shows general tickets from EUR35, limited availability (~65 listed); interactive block map on entradas.atleticodemadrid.com. Previously logged 2026-11-25 as members-only with the general sale date unclear. Medium confidence |
+
+(Process note: today's email was compared first against a stale branch copy of this log, so it presented this item as new rather than as an update to the 2026-11-25 row. Not logged, no change: Las Palmas vs Tenerife 2027-01-03, ~15,000 tickets taken by 12-16, but the 12-17 general sale opening is not confirmed. Real Madrid vs LASK still VIP only. Barcelona vs Valencia general sale still unconfirmed. Copa del Rey round-of-16 draw 2026-12-18; sales follow. Coldplay at Centenario still has no on-sale date.)
