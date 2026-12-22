@@ -507,3 +507,49 @@ Snippet-based. Official club and ticketing domains could not be loaded from this
 | Estadio Metropolitano (Madrid) | Atletico Madrid vs Real Racing Club — LaLiga MD19 [status update] | 2027-01-09/10 (official calendar: Sat 01-09 14:00, TBC) | On sale now. The official ticket page shows general tickets from EUR35, limited availability (~65 listed); interactive block map on entradas.atleticodemadrid.com. Previously logged 2026-11-25 as members-only with the general sale date unclear. Medium confidence |
 
 (Process note: today's email was compared first against a stale branch copy of this log, so it presented this item as new rather than as an update to the 2026-11-25 row. Not logged, no change: Las Palmas vs Tenerife 2027-01-03, ~15,000 tickets taken by 12-16, but the 12-17 general sale opening is not confirmed. Real Madrid vs LASK still VIP only. Barcelona vs Valencia general sale still unconfirmed. Copa del Rey round-of-16 draw 2026-12-18; sales follow. Coldplay at Centenario still has no on-sale date.)
+
+<!-- The 2026-12-16 entry below was committed to branch claude/main instead of main. It was brought onto main on 2026-12-22. -->
+
+## 2026-12-16
+
+**Note:** WebFetch could not reach any official ticketing domain this round because the session's network egress proxy blocked them. Findings rely on search results that cite official pages. Confidence is noted per row. No seat map was confirmed first-hand.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Monumental (Buenos Aires) | Milo J — "La vida era mas corta – Vuelta Final" [status update] | 2027-06-05 | On sale now. Presale opened 2026-12-14 and general sale 2026-12-15 via All Access. No sellout or extra date reported (medium-high confidence) |
+| Estadio Metropolitano (Madrid) | Hombres G — "Acojonante" (only Spain show of 2027) | 2027-07-03 | On sale now. Sale began 2026-12-14 per official Atletico/Metropolitano news (medium-high confidence) |
+| Estadio Metropolitano (Madrid) | Don Omar — "The Last King Tour" | 2027-07-15 | On sale now via Fever presale. Seen only on aggregators, not on an official page (low confidence) |
+| Estadio San Mames (Bilbao) | Athletic Club vs Levante UD — LaLiga MD21 | ~2027-01-24 | Announced. Member (Socio) sale starts 2027-01-11 10:30; general sale date not yet published (medium confidence) |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs CD Tondela — Taca de Portugal round of 16 | 2026-12-17 | On sale now (members since 12-07, public since 12-08) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs Atletico CP — Taca de Portugal round of 16 | 2026-12-16 | On sale now (match is tonight) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs FC Barcelona — UEFA Champions League league phase | 2027-01-20 | On sale now, members only so far (since 2026-11-11) |
+| Estadio Jose Alvalade (Lisbon) | Sporting CP vs CD Santa Clara — Liga Betclic MD18 | 2027-01-10 | Listed with buy links on sporting.pt/bilhetes, but club pages give conflicting dates (low-medium confidence) |
+| Estadio Jose Alvalade (Lisbon) | Jennifer Lopez — "Space Angel Summer Tour" | 2027-06-30 | On sale now via Ticketline since 2026-12-13 (many sections showing unavailable) |
+| Estadio do Dragao (Porto) | FC Porto vs SK Slavia Praha — UEFA Champions League | 2027-01-19 | On sale now (since 2026-11-25, members with dues paid) |
+
+**No change:**
+- Real Madrid vs LASK, Real Madrid vs Betis and Real Madrid vs Barcelona: still VIP only; general sale "coming soon".
+- Barca vs Valencia and Barca vs Elche: general sale still unconfirmed.
+- Las Palmas vs Tenerife: general sale of seats left unclaimed by season-ticket holders opens 2026-12-17, as logged.
+- UCL Final 2027: no UEFA ballot details yet.
+- Mestalla: second-half 2026-27 sale not announced.
+- Nueva Romareda: no events yet; the 2027 Zaragoza concerts are at the temporary Ibercaja Estadio.
+- Agadir, Fes, Marrakech and Tanger: nothing on sale or announced.
+- Centenario: Luis Miguel announced for 2027-12-01, but no on-sale date yet, so not logged.
+- Gran Canaria: Don Omar announced for 2027-07-24 at the stadium annex, but no on-sale date yet, so not logged.
+
+## 2026-12-22
+
+Snippet-based. Official club and ticketing domains could not be loaded from this session. Seat maps were not checked first-hand. Read from origin/main before comparing, plus the 2026-12-16 branch entry above.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs Getafe CF — LaLiga MD18 [status update] | 2027-01-03 16:15 | Announced — general public sale opens 2026-12-28 09:00 (Madridistas 12-23 13:00; socios without season tickets since 12-21), from EUR75. VIP already on sale. High confidence (realmadrid.com) |
+| Estadio Santiago Bernabeu (Madrid) | Real Madrid vs LASK — UEFA Champions League MD7 [status update] | 2027-01-19 21:00 | Announced — general public sale opens 2026-12-29 09:00 (socios without season tickets 12-23 09:00; Madridistas 12-28 13:00). VIP already on sale. High confidence (realmadrid.com) |
+| Estadio Metropolitano (Madrid) | Atletico Madrid vs Elche CF — LaLiga MD25 | 2027-02-20/21 (TBC) | On sale now — general sale scheduled from 2026-12-12 10:00 per official ticket page. Medium-high confidence |
+| Estadio Metropolitano (Madrid) | Estopa — "La Maketa" tour, second date | 2027-07-08 20:30 | On sale now — stadium site shows 07-08 available and 07-09 sold out; a 2026-11-20 band statement said Madrid sold out. Medium confidence |
+| Estadio de Balaidos (Vigo) | RC Celta vs RC Deportivo — LaLiga (derby) | 2027-01-03 21:00 | On sale now — sale reported 2026-12-16; Carne Celtista first 48h, then general public if seats remain (not confirmed). Medium confidence |
+| Estadio San Mames (Bilbao) | Athletic Club vs RC Deportivo — Copa del Rey round of 16 | 2027-01-06 18:45 | Announced — 24h Club Athletic Premium presale announced 2026-12-21; general sale date not found. Report again when general sale opens. Medium-high confidence |
+| Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs Sporting CP — Liga Betclic MD16 | 2026-12-29 20:45 | Sold out — Benfica member sale opened 2026-12-18; Sporting away allocation (from 12-21) also reported sold out |
+
+(Not logged, no change: Las Palmas vs Tenerife 2027-01-03, season-ticket window extended to 12-23, so the 12-17 general release may have moved. Real Madrid vs Levante, now listed for 01-09, and vs Betis 01-24: general sale still "coming soon". No on-sale date: Valencia vs Alaves Copa at Mestalla 01-06, River vs Inter Miami 01-19, Luis Miguel at Centenario 2027-12-01, Las Palmas vs Girona 01-17. Sporting vs Santa Clara: sporting.pt now lists 01-02, other sources 01-10. Nothing found for Agadir, Fes, Marrakech, Tanger or Nueva Romareda.)
