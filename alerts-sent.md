@@ -553,3 +553,15 @@ Snippet-based. Official club and ticketing domains could not be loaded from this
 | Estadio do Sport Lisboa e Benfica (Lisbon) | SL Benfica vs Sporting CP — Liga Betclic MD16 | 2026-12-29 20:45 | Sold out — Benfica member sale opened 2026-12-18; Sporting away allocation (from 12-21) also reported sold out |
 
 (Not logged, no change: Las Palmas vs Tenerife 2027-01-03, season-ticket window extended to 12-23, so the 12-17 general release may have moved. Real Madrid vs Levante, now listed for 01-09, and vs Betis 01-24: general sale still "coming soon". No on-sale date: Valencia vs Alaves Copa at Mestalla 01-06, River vs Inter Miami 01-19, Luis Miguel at Centenario 2027-12-01, Las Palmas vs Girona 01-17. Sporting vs Santa Clara: sporting.pt now lists 01-02, other sources 01-10. Nothing found for Agadir, Fes, Marrakech, Tanger or Nueva Romareda.)
+
+## 2026-12-23
+
+Snippet-based. Official club and ticketing domains could not be loaded from this session. Seat maps were not checked first-hand. Read from origin/main before comparing. Checked at about 07:15 UTC, before today's 12:00 (Spanish time) sale openings.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio San Mames (Bilbao) | Athletic Club vs RC Deportivo — Copa del Rey round of 16 [status update] | 2027-01-06 18:45 | Announced — general sale starts 2026-12-23, after the Club Athletic presale ends at 12:00 (athletic-club.eus news 12-22). Exact opening time and prices not seen. High confidence |
+| Estadio de Balaidos (Vigo) | RC Celta vs Valencia CF — LaLiga MD20 | 2027-01-17 (TBC) | On sale now — Carne Celtista since 2026-12-22 12:00; general public from 12-23 12:00 via rccelta.es, from EUR18 (both stages already reported). High confidence |
+| Estadio Monumental (Buenos Aires) | River Plate vs Inter Miami CF — international friendly | 2027-01-19 20:00 | Announced — member/corporate presale via RiverID 2026-12-22 13:00 to 12-27 20:00; further member stages to follow; no general sale date. Organiser and seller: COC Global. Press-reported ARS 70,000–190,000. Report again when general sale opens. High confidence |
+
+(Not logged, no change: Real Madrid vs Levante 01-09 and vs Betis 01-24, general sale still "coming soon". Las Palmas vs Tenerife 01-03: season-ticket window ends 12-23; one press source says general online sale has been open since 12-02. No on-sale date found: Valencia vs Alaves Copa at Mestalla, Luis Miguel at Centenario 2027-12-01, El Mago Pop at the Bernabeu, Atletico vs Espanyol ~01-30/31, Celta vs Lillestrom 01-28, Benfica vs AZ 01-28 (only a Benfica Viagens package for members seen), Las Palmas vs Girona 01-17, Porto vs Rio Ave ~01-24. Nothing found for Agadir, Fes, Marrakech, Tanger or Nueva Romareda.)
