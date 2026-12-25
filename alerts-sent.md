@@ -576,3 +576,14 @@ Snippet-based. Official club and ticketing domains could not be loaded from this
 | Estadio Mestalla (Valencia) | Valencia CF vs Deportivo Alaves — Copa del Rey round of 16 | 2027-01-07 21:00 | On sale now — members since 2026-12-23 10:00; general public from 12-24 10:01 (both stages already reported; opening not confirmed first-hand). Price not seen. High confidence (valenciacf.com) |
 
 (Not logged, no change: River vs Inter Miami 01-19, still member presale only, no general sale date. Real Madrid vs Getafe / vs LASK general sales still due 12-28 and 12-29. Real Madrid vs Levante 01-09 and vs Betis 01-24: no general sale date found. Las Palmas vs Tenerife 01-03: public prices EUR42–175 published, release of unclaimed season-ticket seats not confirmed. Atletico vs Espanyol 01-30/31: official pages conflict on sale status, "notify me" page still up. Sporting vs Santa Clara: sporting.pt lists 01-02 20:30, public sale not confirmed. No on-sale date found: Luis Miguel at Centenario 2027-12-01, Real Sociedad vs Malaga 01-24, Celta vs Lillestrom 01-28, Benfica vs AZ 01-28 and vs Moreirense 01-31, Porto vs Rio Ave ~01-24, Valencia second-half LaLiga matches. Nothing found for Agadir, Fes, Marrakech, Tanger or Nueva Romareda.)
+
+## 2026-12-25
+
+Snippet-based. Official club and ticketing domains could not be loaded from this session. Seat maps were not checked first-hand. Read from origin/main before comparing.
+
+| Stadium | Event | Event Date | Ticket Status |
+|---|---|---|---|
+| Estadio San Mames (Bilbao) | Athletic Club vs Villarreal CF — LaLiga MD19 [status update] | 2027-01-10 18:30 | On sale now — general public since 2026-12-21, max 4 per person (athletic-club.eus news 12-21); previously logged 2026-11-26 as VIP only. Price not seen. High confidence |
+| Estadio do Dragao (Porto) | FC Porto vs Academico de Viseu — Liga Portugal MD21 | 2027-02-07 weekend (day and time TBC) | On sale now — announced 2026-12-22 via bilhetes.fcporto.pt; non-members must register and download an access card. Price not seen. High confidence (fcporto.pt) |
+
+(Not logged, no change: Real Madrid vs Getafe / vs LASK general sales still due 12-28 and 12-29. Real Madrid vs Levante 01-09 and vs Betis 01-24: general sale still "on sale soon". River vs Inter Miami 01-19: member presale until 12-27, no general sale date. Atletico vs Espanyol ~01-31: official pages still conflict on sale status. Barcelona vs Elche 01-17: official page shows a "Tickets" button, already logged. Las Palmas vs Tenerife 01-03: release of unclaimed season-ticket seats not confirmed. No on-sale date found: Luis Miguel at Centenario 2027-12-01, Celta vs Lillestrom 01-28, Benfica vs AZ 01-28 and vs Moreirense 01-31 (only Benfica Viagens packages), Porto vs Rio Ave ~01-24, Sporting vs Santa Clara and vs Estrela, Athletic vs Osasuna 02-07 and vs Celta 02-21, Valencia second-half LaLiga matches. Nothing found for Agadir, Fes, Marrakech, Tanger or Nueva Romareda.)
