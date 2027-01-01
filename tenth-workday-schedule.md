@@ -10,6 +10,7 @@ weekends and Swiss federal / Zurich cantonal public holidays.
 | October | 2026 | 2026-10-14 (Wednesday) |
 | November | 2026 | 2026-11-13 (Friday) |
 | December | 2026 | 2026-12-14 (Monday) |
+| January | 2027 | 2027-01-15 (Friday) |
 
 ## Notes
 
@@ -33,3 +34,7 @@ weekends and Swiss federal / Zurich cantonal public holidays.
   window; Sechseläuten (Apr 20) and Knabenschiessen (Sep 14) are in other
   months. Dec 1 is a Tuesday. Business days counted: Dec 1, 2, 3, 4, 7, 8, 9,
   10, 11, 14.
+- **January 2027**: Zurich/Swiss public holidays this month are New Year's Day
+  (Fri, Jan 1, excluded) and Berchtoldstag (Sat, Jan 2, already a weekend day);
+  Sechseläuten (Apr 19) and Knabenschiessen (Sep 13) are in other months.
+  Business days counted: Jan 4, 5, 6, 7, 8, 11, 12, 13, 14, 15.
